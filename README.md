@@ -1,10 +1,19 @@
-# 水浒传 AI 海报 · Water Margin AI Posters
+# gen-image · AI 古典名著人物海报
 
-本仓库收录 **108** 张 AI 生成《水浒传》人物竖版封面，分辨率 **720×1280**。
+本仓库收录 AI 生成古典名著人物竖版海报，公开浏览与下载。
+
+## 三国演义（84 张）
+
+- 目录：`assets/sanguoyanyi/`
+- 清单：`manifests/sanguoyanyi-full-manifest.json`
+- 分辨率：**864×1152**（3:4）
+- 名单：见 `assets/sanguoyanyi/README.md`
+
+## 水浒传（108 张）
 
 - 目录：`assets/shuihu/shuihu-batch01` … `shuihu-batch11`
 - 清单：`manifests/shuihu-full-manifest.json`
-- 许可：公开浏览与下载，无保密要求。
+- 分辨率：**720×1280**
 
 ## 克隆
 
