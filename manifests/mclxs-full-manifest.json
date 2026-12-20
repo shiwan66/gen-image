@@ -1,0 +1,868 @@
+{
+  "count": 100,
+  "dimension": "864x1152",
+  "aspect_ratio": "3:4",
+  "collection": "mclxs",
+  "items": [
+    {
+      "index": 1,
+      "filename": "01-hongwu.png",
+      "path": "assets/mclxs/01-hongwu.png",
+      "pinyin": "hongwu",
+      "name": "朱元璋",
+      "nickname": "洪武帝",
+      "title": "洪武帝"
+    },
+    {
+      "index": 2,
+      "filename": "02-jianwen.png",
+      "path": "assets/mclxs/02-jianwen.png",
+      "pinyin": "jianwen",
+      "name": "朱允炆",
+      "nickname": "建文帝",
+      "title": "建文帝"
+    },
+    {
+      "index": 3,
+      "filename": "03-yongle.png",
+      "path": "assets/mclxs/03-yongle.png",
+      "pinyin": "yongle",
+      "name": "朱棣",
+      "nickname": "永乐帝",
+      "title": "永乐帝"
+    },
+    {
+      "index": 4,
+      "filename": "04-hongxi.png",
+      "path": "assets/mclxs/04-hongxi.png",
+      "pinyin": "hongxi",
+      "name": "朱高炽",
+      "nickname": "洪熙帝",
+      "title": "洪熙帝"
+    },
+    {
+      "index": 5,
+      "filename": "05-xuande.png",
+      "path": "assets/mclxs/05-xuande.png",
+      "pinyin": "xuande",
+      "name": "朱瞻基",
+      "nickname": "宣德帝",
+      "title": "宣德帝"
+    },
+    {
+      "index": 6,
+      "filename": "06-zhengtong.png",
+      "path": "assets/mclxs/06-zhengtong.png",
+      "pinyin": "zhengtong",
+      "name": "朱祁镇",
+      "nickname": "正统帝",
+      "title": "正统帝"
+    },
+    {
+      "index": 7,
+      "filename": "07-jingtai.png",
+      "path": "assets/mclxs/07-jingtai.png",
+      "pinyin": "jingtai",
+      "name": "朱祁钰",
+      "nickname": "景泰帝",
+      "title": "景泰帝"
+    },
+    {
+      "index": 8,
+      "filename": "08-chenghua.png",
+      "path": "assets/mclxs/08-chenghua.png",
+      "pinyin": "chenghua",
+      "name": "朱见深",
+      "nickname": "成化帝",
+      "title": "成化帝"
+    },
+    {
+      "index": 9,
+      "filename": "09-hongzhi.png",
+      "path": "assets/mclxs/09-hongzhi.png",
+      "pinyin": "hongzhi",
+      "name": "朱祐樘",
+      "nickname": "弘治帝",
+      "title": "弘治帝"
+    },
+    {
+      "index": 10,
+      "filename": "10-zhengde.png",
+      "path": "assets/mclxs/10-zhengde.png",
+      "pinyin": "zhengde",
+      "name": "朱厚照",
+      "nickname": "正德帝",
+      "title": "正德帝"
+    },
+    {
+      "index": 11,
+      "filename": "11-jiajing.png",
+      "path": "assets/mclxs/11-jiajing.png",
+      "pinyin": "jiajing",
+      "name": "朱厚熜",
+      "nickname": "嘉靖帝",
+      "title": "嘉靖帝"
+    },
+    {
+      "index": 12,
+      "filename": "12-longqing.png",
+      "path": "assets/mclxs/12-longqing.png",
+      "pinyin": "longqing",
+      "name": "朱载垕",
+      "nickname": "隆庆帝",
+      "title": "隆庆帝"
+    },
+    {
+      "index": 13,
+      "filename": "13-wanli.png",
+      "path": "assets/mclxs/13-wanli.png",
+      "pinyin": "wanli",
+      "name": "万历",
+      "nickname": "万历帝"
+    },
+    {
+      "index": 14,
+      "filename": "14-taichang.png",
+      "path": "assets/mclxs/14-taichang.png",
+      "pinyin": "taichang",
+      "name": "泰昌",
+      "nickname": "泰昌帝"
+    },
+    {
+      "index": 15,
+      "filename": "15-tianqi.png",
+      "path": "assets/mclxs/15-tianqi.png",
+      "pinyin": "tianqi",
+      "name": "天启",
+      "nickname": "天启帝"
+    },
+    {
+      "index": 16,
+      "filename": "16-chongzhen.png",
+      "path": "assets/mclxs/16-chongzhen.png",
+      "pinyin": "chongzhen",
+      "name": "崇祯",
+      "nickname": "崇祯帝"
+    },
+    {
+      "index": 17,
+      "filename": "17-liuji.png",
+      "path": "assets/mclxs/17-liuji.png",
+      "pinyin": "liuji",
+      "name": "刘伯温",
+      "nickname": "开国谋主"
+    },
+    {
+      "index": 18,
+      "filename": "18-lishanchang.png",
+      "path": "assets/mclxs/18-lishanchang.png",
+      "pinyin": "lishanchang",
+      "name": "李善长",
+      "nickname": "开国丞相"
+    },
+    {
+      "index": 19,
+      "filename": "19-fangxiaoru.png",
+      "path": "assets/mclxs/19-fangxiaoru.png",
+      "pinyin": "fangxiaoru",
+      "name": "方孝孺",
+      "nickname": "诛十族"
+    },
+    {
+      "index": 20,
+      "filename": "20-yuqian.png",
+      "path": "assets/mclxs/20-yuqian.png",
+      "pinyin": "yuqian",
+      "name": "于谦",
+      "nickname": "保卫北京"
+    },
+    {
+      "index": 21,
+      "filename": "21-wangyangming.png",
+      "path": "assets/mclxs/21-wangyangming.png",
+      "pinyin": "wangyangming",
+      "name": "王阳明",
+      "nickname": "心学圣人"
+    },
+    {
+      "index": 22,
+      "filename": "22-zhangjuzheng.png",
+      "path": "assets/mclxs/22-zhangjuzheng.png",
+      "pinyin": "zhangjuzheng",
+      "name": "张居正",
+      "nickname": "万历首辅"
+    },
+    {
+      "index": 23,
+      "filename": "23-hairui.png",
+      "path": "assets/mclxs/23-hairui.png",
+      "pinyin": "hairui",
+      "name": "海瑞",
+      "nickname": "海青天"
+    },
+    {
+      "index": 24,
+      "filename": "24-yansong.png",
+      "path": "assets/mclxs/24-yansong.png",
+      "pinyin": "yansong",
+      "name": "严嵩",
+      "nickname": "权奸"
+    },
+    {
+      "index": 25,
+      "filename": "25-xujie.png",
+      "path": "assets/mclxs/25-xujie.png",
+      "pinyin": "xujie",
+      "name": "徐阶",
+      "nickname": "倒严首辅",
+      "category": "文臣"
+    },
+    {
+      "index": 26,
+      "filename": "26-yangshiqi.png",
+      "path": "assets/mclxs/26-yangshiqi.png",
+      "pinyin": "yangshiqi",
+      "name": "杨士奇",
+      "nickname": "三杨",
+      "category": "文臣"
+    },
+    {
+      "index": 27,
+      "filename": "27-yangrong.png",
+      "path": "assets/mclxs/27-yangrong.png",
+      "pinyin": "yangrong",
+      "name": "杨荣",
+      "nickname": "三杨",
+      "category": "文臣"
+    },
+    {
+      "index": 28,
+      "filename": "28-yangpu.png",
+      "path": "assets/mclxs/28-yangpu.png",
+      "pinyin": "yangpu",
+      "name": "杨溥",
+      "nickname": "三杨",
+      "category": "文臣"
+    },
+    {
+      "index": 29,
+      "filename": "29-xiejin.png",
+      "path": "assets/mclxs/29-xiejin.png",
+      "pinyin": "xiejin",
+      "name": "解缙",
+      "nickname": "永乐才子",
+      "category": "文臣"
+    },
+    {
+      "index": 30,
+      "filename": "30-yaoguangxiao.png",
+      "path": "assets/mclxs/30-yaoguangxiao.png",
+      "pinyin": "yaoguangxiao",
+      "name": "姚广孝",
+      "nickname": "黑衣宰相",
+      "category": "文臣"
+    },
+    {
+      "index": 31,
+      "filename": "31-zhangduo.png",
+      "path": "assets/mclxs/31-zhangduo.png",
+      "pinyin": "zhangduo",
+      "name": "张璁",
+      "nickname": "大礼议",
+      "category": "文臣"
+    },
+    {
+      "index": 32,
+      "filename": "32-donglun.png",
+      "path": "assets/mclxs/32-donglun.png",
+      "pinyin": "donglun",
+      "name": "董伦",
+      "nickname": "洪武学士",
+      "category": "文臣"
+    },
+    {
+      "index": 33,
+      "filename": "33-xuda.png",
+      "path": "assets/mclxs/33-xuda.png",
+      "pinyin": "xuda",
+      "name": "徐达",
+      "nickname": "中山王",
+      "category": "名将"
+    },
+    {
+      "index": 34,
+      "filename": "34-changyuchun.png",
+      "path": "assets/mclxs/34-changyuchun.png",
+      "pinyin": "changyuchun",
+      "name": "常遇春",
+      "nickname": "开平王",
+      "category": "名将"
+    },
+    {
+      "index": 35,
+      "filename": "35-qijiguang.png",
+      "path": "assets/mclxs/35-qijiguang.png",
+      "pinyin": "qijiguang",
+      "name": "戚继光",
+      "nickname": "蓟辽总兵",
+      "category": "名将"
+    },
+    {
+      "index": 36,
+      "filename": "36-yuanchonghuan.png",
+      "path": "assets/mclxs/36-yuanchonghuan.png",
+      "pinyin": "yuanchonghuan",
+      "name": "袁崇焕",
+      "nickname": "督师蓟辽",
+      "category": "名将"
+    },
+    {
+      "index": 37,
+      "filename": "37-sunchengzong.png",
+      "path": "assets/mclxs/37-sunchengzong.png",
+      "pinyin": "sunchengzong",
+      "name": "孙承宗",
+      "nickname": "经略蓟辽"
+    },
+    {
+      "index": 38,
+      "filename": "38-huzongxian.png",
+      "path": "assets/mclxs/38-huzongxian.png",
+      "pinyin": "huzongxian",
+      "name": "胡宗宪",
+      "nickname": "平倭总督"
+    },
+    {
+      "index": 39,
+      "filename": "39-liruzhen.png",
+      "path": "assets/mclxs/39-liruzhen.png",
+      "pinyin": "liruzhen",
+      "name": "李如松",
+      "nickname": "抗倭名将"
+    },
+    {
+      "index": 40,
+      "filename": "40-lichenggang.png",
+      "path": "assets/mclxs/40-lichenggang.png",
+      "pinyin": "lichenggang",
+      "name": "李成梁",
+      "nickname": "铁岭总兵"
+    },
+    {
+      "index": 41,
+      "filename": "41-yangsichang.png",
+      "path": "assets/mclxs/41-yangsichang.png",
+      "pinyin": "yangsichang",
+      "name": "杨嗣昌",
+      "nickname": "湖广督师"
+    },
+    {
+      "index": 42,
+      "filename": "42-shikefa.png",
+      "path": "assets/mclxs/42-shikefa.png",
+      "pinyin": "shikefa",
+      "name": "史可法",
+      "nickname": "殉国名臣"
+    },
+    {
+      "index": 43,
+      "filename": "43-zuoliangyu.png",
+      "path": "assets/mclxs/43-zuoliangyu.png",
+      "pinyin": "zuoliangyu",
+      "name": "左良玉",
+      "nickname": "宁南侯"
+    },
+    {
+      "index": 44,
+      "filename": "44-xiayan.png",
+      "path": "assets/mclxs/44-xiayan.png",
+      "pinyin": "xiayan",
+      "name": "夏言",
+      "nickname": "嘉靖首辅"
+    },
+    {
+      "index": 45,
+      "filename": "45-gaogong.png",
+      "path": "assets/mclxs/45-gaogong.png",
+      "pinyin": "gaogong",
+      "name": "高拱",
+      "nickname": "隆庆首辅"
+    },
+    {
+      "index": 46,
+      "filename": "46-shenshihang.png",
+      "path": "assets/mclxs/46-shenshihang.png",
+      "pinyin": "shenshihang",
+      "name": "申时行",
+      "nickname": "万历首辅"
+    },
+    {
+      "index": 47,
+      "filename": "47-wangxijue.png",
+      "path": "assets/mclxs/47-wangxijue.png",
+      "pinyin": "wangxijue",
+      "name": "王锡爵",
+      "nickname": "内阁大学士"
+    },
+    {
+      "index": 48,
+      "filename": "48-yexianggao.png",
+      "path": "assets/mclxs/48-yexianggao.png",
+      "pinyin": "yexianggao",
+      "name": "叶向高",
+      "nickname": "东林首辅"
+    },
+    {
+      "index": 49,
+      "filename": "49-zhenghe.png",
+      "path": "assets/mclxs/49-zhenghe.png",
+      "pinyin": "zhenghe",
+      "name": "郑和",
+      "nickname": "三宝太监",
+      "category": "宦官"
+    },
+    {
+      "index": 50,
+      "filename": "50-wangzhen.png",
+      "path": "assets/mclxs/50-wangzhen.png",
+      "pinyin": "wangzhen",
+      "name": "王振",
+      "nickname": "土木之乱",
+      "category": "宦官"
+    },
+    {
+      "index": 51,
+      "filename": "51-caojixiang.png",
+      "path": "assets/mclxs/51-caojixiang.png",
+      "pinyin": "caojixiang",
+      "name": "曹吉祥",
+      "nickname": "曹石之变",
+      "category": "宦官"
+    },
+    {
+      "index": 52,
+      "filename": "52-wangzhi.png",
+      "path": "assets/mclxs/52-wangzhi.png",
+      "pinyin": "wangzhi",
+      "name": "汪直",
+      "nickname": "西厂",
+      "category": "宦官"
+    },
+    {
+      "index": 53,
+      "filename": "53-liujin.png",
+      "path": "assets/mclxs/53-liujin.png",
+      "pinyin": "liujin",
+      "name": "刘瑾",
+      "nickname": "八虎",
+      "category": "宦官"
+    },
+    {
+      "index": 54,
+      "filename": "54-qianning.png",
+      "path": "assets/mclxs/54-qianning.png",
+      "pinyin": "qianning",
+      "name": "钱宁",
+      "nickname": "正德佞幸",
+      "category": "宦官"
+    },
+    {
+      "index": 55,
+      "filename": "55-jiangbin.png",
+      "path": "assets/mclxs/55-jiangbin.png",
+      "pinyin": "jiangbin",
+      "name": "江彬",
+      "nickname": "边帅佞臣",
+      "category": "宦官"
+    },
+    {
+      "index": 56,
+      "filename": "56-weizhongxian.png",
+      "path": "assets/mclxs/56-weizhongxian.png",
+      "pinyin": "weizhongxian",
+      "name": "魏忠贤",
+      "nickname": "九千岁",
+      "category": "宦官"
+    },
+    {
+      "index": 57,
+      "filename": "57-keshi.png",
+      "path": "assets/mclxs/57-keshi.png",
+      "pinyin": "keshi",
+      "name": "客氏",
+      "nickname": "奉圣夫人",
+      "category": "宦官"
+    },
+    {
+      "index": 58,
+      "filename": "58-fengbao.png",
+      "path": "assets/mclxs/58-fengbao.png",
+      "pinyin": "fengbao",
+      "name": "冯保",
+      "nickname": "万历大珰",
+      "category": "宦官"
+    },
+    {
+      "index": 59,
+      "filename": "59-zhangyong.png",
+      "path": "assets/mclxs/59-zhangyong.png",
+      "pinyin": "zhangyong",
+      "name": "张永",
+      "nickname": "豹房内外",
+      "category": "宦官"
+    },
+    {
+      "index": 60,
+      "filename": "60-liangfang.png",
+      "path": "assets/mclxs/60-liangfang.png",
+      "pinyin": "liangfang",
+      "name": "梁芳",
+      "nickname": "御用监",
+      "category": "宦官"
+    },
+    {
+      "index": 61,
+      "filename": "61-shangming.png",
+      "path": "assets/mclxs/61-shangming.png",
+      "pinyin": "shangming",
+      "name": "尚铭",
+      "nickname": "成化东厂",
+      "category": "宦官"
+    },
+    {
+      "index": 62,
+      "filename": "62-gudayong.png",
+      "path": "assets/mclxs/62-gudayong.png",
+      "pinyin": "gudayong",
+      "name": "谷大用",
+      "nickname": "西内权阉",
+      "category": "宦官"
+    },
+    {
+      "index": 63,
+      "filename": "63-wangan.png",
+      "path": "assets/mclxs/63-wangan.png",
+      "pinyin": "wangan",
+      "name": "王安",
+      "nickname": "天启秉笔",
+      "category": "宦官"
+    },
+    {
+      "index": 64,
+      "filename": "64-chenju.png",
+      "path": "assets/mclxs/64-chenju.png",
+      "pinyin": "chenju",
+      "name": "陈矩",
+      "nickname": "司礼监掌印",
+      "category": "宦官"
+    },
+    {
+      "index": 65,
+      "filename": "65-mahuanghou.png",
+      "path": "assets/mclxs/65-mahuanghou.png",
+      "pinyin": "mahuanghou",
+      "name": "马皇后",
+      "nickname": "孝慈高皇后",
+      "category": "后宫"
+    },
+    {
+      "index": 66,
+      "filename": "66-xuhuanghou.png",
+      "path": "assets/mclxs/66-xuhuanghou.png",
+      "pinyin": "xuhuanghou",
+      "name": "徐皇后",
+      "nickname": "仁孝皇后",
+      "category": "后宫"
+    },
+    {
+      "index": 67,
+      "filename": "67-sunguifei.png",
+      "path": "assets/mclxs/67-sunguifei.png",
+      "pinyin": "sunguifei",
+      "name": "孙贵妃",
+      "nickname": "成祖贵妃",
+      "category": "后宫"
+    },
+    {
+      "index": 68,
+      "filename": "68-wanfei.png",
+      "path": "assets/mclxs/68-wanfei.png",
+      "pinyin": "wanfei",
+      "name": "万贵妃",
+      "nickname": "万贞儿",
+      "category": "后宫"
+    },
+    {
+      "index": 69,
+      "filename": "69-qianhuanghou.png",
+      "path": "assets/mclxs/69-qianhuanghou.png",
+      "pinyin": "qianhuanghou",
+      "name": "钱皇后",
+      "nickname": "英宗中宫",
+      "category": "后宫"
+    },
+    {
+      "index": 70,
+      "filename": "70-zhouhuanghou.png",
+      "path": "assets/mclxs/70-zhouhuanghou.png",
+      "pinyin": "zhouhuanghou",
+      "name": "周皇后",
+      "nickname": "思宗中宫",
+      "category": "后宫"
+    },
+    {
+      "index": 71,
+      "filename": "71-tianfei.png",
+      "path": "assets/mclxs/71-tianfei.png",
+      "pinyin": "tianfei",
+      "name": "田贵妃",
+      "nickname": "思宗贵妃",
+      "category": "后宫"
+    },
+    {
+      "index": 72,
+      "filename": "72-zhengfei.png",
+      "path": "assets/mclxs/72-zhengfei.png",
+      "pinyin": "zhengfei",
+      "name": "郑贵妃",
+      "nickname": "神宗宠妃",
+      "category": "后宫"
+    },
+    {
+      "index": 73,
+      "filename": "73-shenhuangfei.png",
+      "path": "assets/mclxs/73-shenhuangfei.png",
+      "pinyin": "shenhuangfei",
+      "name": "沈皇贵妃",
+      "nickname": "万历妃",
+      "category": "后宫"
+    },
+    {
+      "index": 74,
+      "filename": "74-liguifei.png",
+      "path": "assets/mclxs/74-liguifei.png",
+      "pinyin": "liguifei",
+      "name": "李贵妃",
+      "nickname": "穆宗生母",
+      "category": "后宫"
+    },
+    {
+      "index": 75,
+      "filename": "75-wangongfei.png",
+      "path": "assets/mclxs/75-wangongfei.png",
+      "pinyin": "wangongfei",
+      "name": "王恭妃",
+      "nickname": "神宗恭妃",
+      "category": "后宫"
+    },
+    {
+      "index": 76,
+      "filename": "76-zhangyufei.png",
+      "path": "assets/mclxs/76-zhangyufei.png",
+      "pinyin": "zhangyufei",
+      "name": "张裕妃",
+      "nickname": "熹宗妃",
+      "category": "后宫"
+    },
+    {
+      "index": 77,
+      "filename": "77-xiaojing.png",
+      "path": "assets/mclxs/77-xiaojing.png",
+      "pinyin": "xiaojing",
+      "name": "孝靖皇后",
+      "nickname": "太子之母",
+      "category": "后宫"
+    },
+    {
+      "index": 78,
+      "filename": "78-cisheng.png",
+      "path": "assets/mclxs/78-cisheng.png",
+      "pinyin": "cisheng",
+      "name": "慈圣太后",
+      "nickname": "神宗生母",
+      "category": "后宫"
+    },
+    {
+      "index": 79,
+      "filename": "79-xiaoding.png",
+      "path": "assets/mclxs/79-xiaoding.png",
+      "pinyin": "xiaoding",
+      "name": "孝定太后",
+      "nickname": "国本之争",
+      "category": "后宫"
+    },
+    {
+      "index": 80,
+      "filename": "80-xiangjun.png",
+      "path": "assets/mclxs/80-xiangjun.png",
+      "pinyin": "xiangjun",
+      "name": "李香君",
+      "nickname": "秦淮才女",
+      "category": "后宫"
+    },
+    {
+      "index": 81,
+      "filename": "81-chenyouliang.png",
+      "path": "assets/mclxs/81-chenyouliang.png",
+      "pinyin": "chenyouliang",
+      "name": "陈友谅",
+      "nickname": "汉王",
+      "category": "敌帅"
+    },
+    {
+      "index": 82,
+      "filename": "82-zhangshicheng.png",
+      "path": "assets/mclxs/82-zhangshicheng.png",
+      "pinyin": "zhangshicheng",
+      "name": "张士诚",
+      "nickname": "吴王",
+      "category": "敌帅"
+    },
+    {
+      "index": 83,
+      "filename": "83-yuanshundi.png",
+      "path": "assets/mclxs/83-yuanshundi.png",
+      "pinyin": "yuanshundi",
+      "name": "元顺帝",
+      "nickname": "大元末帝",
+      "category": "敌帅"
+    },
+    {
+      "index": 84,
+      "filename": "84-yexian.png",
+      "path": "assets/mclxs/84-yexian.png",
+      "pinyin": "yexian",
+      "name": "也先",
+      "nickname": "瓦剌太师",
+      "category": "敌帅"
+    },
+    {
+      "index": 85,
+      "filename": "85-andahan.png",
+      "path": "assets/mclxs/85-andahan.png",
+      "pinyin": "andahan",
+      "name": "俺答汗",
+      "nickname": "三边称雄"
+    },
+    {
+      "index": 86,
+      "filename": "86-nuerhachi.png",
+      "path": "assets/mclxs/86-nuerhachi.png",
+      "pinyin": "nuerhachi",
+      "name": "努尔哈赤",
+      "nickname": "清太祖"
+    },
+    {
+      "index": 87,
+      "filename": "87-huangtaiji.png",
+      "path": "assets/mclxs/87-huangtaiji.png",
+      "pinyin": "huangtaiji",
+      "name": "皇太极",
+      "nickname": "清太宗"
+    },
+    {
+      "index": 88,
+      "filename": "88-duoduo.png",
+      "path": "assets/mclxs/88-duoduo.png",
+      "pinyin": "duoduo",
+      "name": "多尔衮",
+      "nickname": "摄政王"
+    },
+    {
+      "index": 89,
+      "filename": "89-lixicheng.png",
+      "path": "assets/mclxs/89-lixicheng.png",
+      "pinyin": "lixicheng",
+      "name": "李自成",
+      "nickname": "闯王"
+    },
+    {
+      "index": 90,
+      "filename": "90-zhangxianzhong.png",
+      "path": "assets/mclxs/90-zhangxianzhong.png",
+      "pinyin": "zhangxianzhong",
+      "name": "张献忠",
+      "nickname": "大西王"
+    },
+    {
+      "index": 91,
+      "filename": "91-wusangui.png",
+      "path": "assets/mclxs/91-wusangui.png",
+      "pinyin": "wusangui",
+      "name": "吴三桂",
+      "nickname": "平西王"
+    },
+    {
+      "index": 92,
+      "filename": "92-hongchengchou.png",
+      "path": "assets/mclxs/92-hongchengchou.png",
+      "pinyin": "hongchengchou",
+      "name": "洪承畴",
+      "nickname": "蓟辽总督"
+    },
+    {
+      "index": 93,
+      "filename": "93-fengchenxiu.png",
+      "path": "assets/mclxs/93-fengchenxiu.png",
+      "pinyin": "fengchenxiu",
+      "name": "丰臣秀吉",
+      "nickname": "日本关白"
+    },
+    {
+      "index": 94,
+      "filename": "94-xuhai.png",
+      "path": "assets/mclxs/94-xuhai.png",
+      "pinyin": "xuhai",
+      "name": "徐海",
+      "nickname": "倭寇巨枭"
+    },
+    {
+      "index": 95,
+      "filename": "95-bayan.png",
+      "path": "assets/mclxs/95-bayan.png",
+      "pinyin": "bayan",
+      "name": "伯颜",
+      "nickname": "灭宋元帅"
+    },
+    {
+      "index": 96,
+      "filename": "96-tuotuo.png",
+      "path": "assets/mclxs/96-tuotuo.png",
+      "pinyin": "tuotuo",
+      "name": "脱脱",
+      "nickname": "元末名相"
+    },
+    {
+      "index": 97,
+      "filename": "97-abatai.png",
+      "path": "assets/mclxs/97-abatai.png",
+      "pinyin": "abatai",
+      "name": "阿巴泰",
+      "nickname": "后金贝勒"
+    },
+    {
+      "index": 98,
+      "filename": "98-zhizhilong.png",
+      "path": "assets/mclxs/98-zhizhilong.png",
+      "pinyin": "zhizhilong",
+      "name": "郑芝龙",
+      "nickname": "海上霸王"
+    },
+    {
+      "index": 99,
+      "filename": "99-daishan.png",
+      "path": "assets/mclxs/99-daishan.png",
+      "pinyin": "daishan",
+      "name": "代善",
+      "nickname": "礼亲王"
+    },
+    {
+      "index": 100,
+      "filename": "100-hongguang.png",
+      "path": "assets/mclxs/100-hongguang.png",
+      "pinyin": "hongguang",
+      "name": "弘光帝",
+      "nickname": "弘光帝"
+    }
+  ]
+}

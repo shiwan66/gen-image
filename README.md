@@ -1,9 +1,22 @@
-# 水浒传 AI 海报 · Water Margin AI Posters
+# 历史小说 AI 人物海报 · Historical Novel AI Posters
 
-本仓库收录 **108** 张 AI 生成《水浒传》人物竖版封面，分辨率 **720×1280**。
+本仓库收录多套 AI 生成人物竖版海报，公开浏览与下载。
 
-- 目录：`assets/shuihu/shuihu-batch01` … `shuihu-batch11`
+## 水浒传 · Water Margin
+
+**108** 张竖版封面，分辨率 **720×1280**。
+
+- 目录：`assets/shuihu/`
 - 清单：`manifests/shuihu-full-manifest.json`
+
+## 明朝那些事儿 · Ming Dynasty Those Things
+
+**100** 张竖版海报，画幅 **3:4**（**864×1152**），明代史诗国风。
+
+- 目录：`assets/mclxs/`
+- 清单：`manifests/mclxs-full-manifest.json`
+- 人物分组与风格说明：`assets/mclxs/README.md`
+
 - 许可：公开浏览与下载，无保密要求。
 
 ## 克隆
