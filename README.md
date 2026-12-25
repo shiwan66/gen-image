@@ -1,28 +1,18 @@
-# 水浒传 AI 海报 · Water Margin AI Posters
+# 战锤 40K AI 人物海报 · Warhammer 40K AI Posters
 
-本仓库收录 **108** 张 AI 生成《水浒传》人物竖版封面，分辨率 **720×1280**。
+本仓库（`40k` 分支）收录战锤 40K AI 人物竖版海报，公开浏览与下载。
 
-- 目录：`assets/shuihu/shuihu-batch01` … `shuihu-batch11`
-- 清单：`manifests/shuihu-full-manifest.json`
-- 许可：公开浏览与下载，无保密要求。
+## 战锤 40K（56 张）
+
+- 目录：`assets/40k/`
+- 清单：`manifests/40k-full-manifest.json`
+- 画幅：**3:4**（**864×1152**）
+- 风格与名单：见 `assets/40k/README.md`
 
 ## 克隆
 
 ```bash
-git clone https://github.com/shiwan66/gen-image.git
-```
-
-## 海报文件
-
-若 `assets/shuihu/` 尚未出现，可在 GitHub **Actions → Import poster tarball** 中运行工作流，填写公开可访问的 `shuihu-108-posters.tar.gz` 下载地址；工作流会用仓库 `GITHUB_TOKEN` 提交 108 张 PNG。
-
-也可在本机执行：
-
-```bash
-git clone https://github.com/shiwan66/gen-image.git
-cd gen-image
-# 从 Cursor Project store 拷贝 batch01–11 后：
-git add assets/shuihu && git commit -m "Add posters" && git push
+git clone -b 40k https://github.com/shiwan66/gen-image.git
 ```
 
 ## 授权
