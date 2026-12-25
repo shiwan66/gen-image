@@ -1,7 +1,7 @@
 {
   "project": "三国演义人物海报",
-  "count": 84,
-  "index_range": "01-84",
+  "count": 88,
+  "index_range": "01-84,85-88",
   "aspect_ratio": "3:4",
   "dimension_pattern": "864x1152",
   "style": "国风史诗写实 / 竖版 / 左上竖排大字姓名+小红印身份 / 暖金侧逆光 / 朱红玄黑青铜金",
@@ -17,8 +17,8 @@
   ],
   "merged_at": "2026-12-20T07:50:00Z",
   "summary": {
-    "total": 84,
-    "ok": 84,
+    "total": 88,
+    "ok": 88,
     "width": 864,
     "height": 1152
   },
@@ -1292,6 +1292,87 @@
       ],
       "background": "蜀汉军阵",
       "repo_path": "assets/sanguoyanyi/84-zhangbao.png"
+    },
+    {
+      "index": 85,
+      "name": "张绣",
+      "nickname": "北地枪王",
+      "pinyin": "zhangxiu",
+      "filename": "85-zhangxiu.png",
+      "path": "/cursor/stores/bc-5357d084-8ee8-44b6-8bcb-2e20ee007db3/media/sanguoyanyi/85-zhangxiu.png",
+      "width": 864,
+      "height": 1152,
+      "status": "ok",
+      "text_ok": true,
+      "text_checked": [
+        "张绣",
+        "诸侯·北地枪王"
+      ],
+      "background": "北地军营与长枪旌旗",
+      "repo_path": "assets/sanguoyanyi/85-zhangxiu.png",
+      "extra": true
+    },
+    {
+      "index": 86,
+      "name": "李儒",
+      "nickname": "毒士",
+      "pinyin": "liru",
+      "filename": "86-liru.png",
+      "path": "/cursor/stores/bc-5357d084-8ee8-44b6-8bcb-2e20ee007db3/media/sanguoyanyi/86-liru.png",
+      "width": 864,
+      "height": 1152,
+      "status": "ok",
+      "text_ok": true,
+      "text_checked": [
+        "李儒",
+        "谋士·毒士"
+      ],
+      "background": "长安暗帐烛火宫阙",
+      "repo_path": "assets/sanguoyanyi/86-liru.png",
+      "extra": true
+    },
+    {
+      "index": 87,
+      "name": "庞德",
+      "nickname": "抬棺死战",
+      "pinyin": "pangde",
+      "filename": "87-pangde.png",
+      "path": "/cursor/stores/bc-5357d084-8ee8-44b6-8bcb-2e20ee007db3/media/sanguoyanyi/87-pangde.png",
+      "width": 864,
+      "height": 1152,
+      "status": "ok",
+      "text_ok": true,
+      "text_checked": [
+        "庞德",
+        "武将·抬棺死战"
+      ],
+      "background": "关中雪原棺椁汉旗",
+      "repo_path": "assets/sanguoyanyi/87-pangde.png",
+      "extra": true
+    },
+    {
+      "index": 88,
+      "name": "周泰",
+      "nickname": "江东猛虎",
+      "pinyin": "zhoutai",
+      "filename": "88-zhoutai.png",
+      "path": "/cursor/stores/bc-5357d084-8ee8-44b6-8bcb-2e20ee007db3/media/sanguoyanyi/88-zhoutai.png",
+      "width": 864,
+      "height": 1152,
+      "status": "ok",
+      "text_ok": true,
+      "text_checked": [
+        "周泰",
+        "武将·江东猛虎"
+      ],
+      "background": "江东江面楼船战旗",
+      "repo_path": "assets/sanguoyanyi/88-zhoutai.png",
+      "extra": true
     }
-  ]
+  ],
+  "extras": {
+    "range": "85-88",
+    "note": "用户名单补遗，风格与 01-84 批次一致",
+    "added_at": "2026-12-25T15:13:34Z"
+  }
 }
