@@ -11,7 +11,7 @@
 
 ## 明朝那些事儿 · Ming Dynasty Those Things
 
-**100** 张竖版海报，画幅 **3:4**（**864×1152**），明代史诗国风。
+**139** 张竖版海报，画幅 **3:4**（**864×1152**），明代史诗国风。
 
 - 目录：`assets/mclxs/`
 - 清单：`manifests/mclxs-full-manifest.json`
